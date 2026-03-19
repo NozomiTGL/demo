@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Practice 2.2</string>
+    <string name="titulo">Prática de Desenvolvimento de Aplicativos Móveis 2.2</string>
+    <string name="nombre">By: NozomiTGL</string>
+    <string name="descimg">Imagem da Srta. Graves</string>
+    <string name="txt1">Este é um aplicativo de teste que passou por diversas alterações durante as aulas de desenvolvimento de aplicativos móveis.</string>
+    <string name="txt2">Este é um teste de alternância de idiomas.</string>
+    <string name="cyn">Imagem Cyn</string>
+    <string name="entergun">Imagem de Enter the Gungeon</string>
+    <string name="icon_splat">Imagem do ícone de Splatoon</string>
+    <string name="foleg">Linda imagem de fundo</string>
+    <string name="amogos">Imagem entre nós</string>
+</resources>

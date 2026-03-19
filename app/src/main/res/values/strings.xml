@@ -1,0 +1,13 @@
+<resources>
+        <string name="app_name">Practice 2.2</string>
+        <string name="titulo">Mobile App Development Practice 2.2</string>
+        <string name="nombre">By: NozomiTGL</string>
+        <string name="descimg">Image of Miss Graves</string>
+        <string name="txt1">This is a testing application that underwent various changes during the mobile application development classes</string>
+        <string name="txt2">This is a test for language switching</string>
+        <string name="cyn">Cyn image</string>
+        <string name="entergun">Enter the Gungeon image</string>
+        <string name="icon_splat">Splatoon icon image</string>
+        <string name="foleg">Beautiful background image</string>
+        <string name="amogos">Among Us image</string>
+</resources>

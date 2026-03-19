@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Práctica 2.2</string>
+    <string name="titulo">Práctica 2.2 de Desarrollo de Aplicaciones Móviles</string>
+    <string name="nombre">By: NozomiTGL</string>
+    <string name="descimg">Imagen de la señorita Graves</string>
+    <string name="txt1">Esta es una aplicacion de pruebas a la cual se le hicieron diferents cambios durante las clases de desarrollo de aplicaciones moviles</string>
+    <string name="txt2">Esto es una prueba para cambio de idioma</string>
+    <string name="cyn">Imagen de cyn</string>
+    <string name="entergun">Imagen de enter the gungueon</string>
+    <string name="icon_splat">Imagen de un icono de splatoon</string>
+    <string name="foleg">Imagen de un fondo bonito</string>
+    <string name="amogos">Imagen de among us</string>
+</resources>
